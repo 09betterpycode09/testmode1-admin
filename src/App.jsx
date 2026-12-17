@@ -276,9 +276,7 @@ export default function App() {
       <footer className="border-t border-white/10 bg-black/20 py-10 text-center">
         <div className="mb-3 text-3xl">🎄 ✨ 🎁</div>
         <p className="font-semibold text-amber-200">С Новым годом!</p>
-        <p className="mt-2 text-sm text-white/40">
-          Пусть ваши мечты сбудутся 
-        </p>
+        <p className="mt-2 text-sm text-white/40">Пусть ваши мечты сбудутся</p>
       </footer>
     </div>
   );
